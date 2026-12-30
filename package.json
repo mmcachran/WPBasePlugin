@@ -51,7 +51,7 @@
     "require-dir": "^0.3.2",
     "run-sequence": "^1.2.2",
     "webpack": "^4.0.1",
-    "webpack-cli": "^2.0.10",
+    "webpack-cli": "^8.0.0",
     "webpack-stream": "^7.0.0"
   },
   "dependencies": {
